@@ -1,0 +1,55 @@
+:root {
+  --bg: #f9fafb;
+  --page: #ffffff;
+  --text: #111827;
+  --muted: #6b7280;
+  --accent: #d97706;
+  --accent-hover: #b45309;
+  --border: #e5e7eb;
+  --shadow: 0 6px 15px rgba(0, 0, 0, 0.06);
+  --radius-lg: 12px;
+  --radius-md: 8px;
+  font-family: "Inter", "Poppins", sans-serif;
+}
+
+/* Reset and smoothness */
+body {
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Buttons */
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+/* Inputs */
+input, textarea {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.2s;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 6px rgba(217, 119, 6, 0.3);
+  outline: none;
+}
