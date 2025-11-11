@@ -1,21 +1,21 @@
 :root {
-  --primary: #232f3e;
-  --button: #f0c14b;
-  --button-hover: #f4d078;
-  --border: #a6a6a6;
-  --border-light: #ddd;
-  --text: #111;
-  --error: #e31919;
+  --primary: #7c3aed;
+  --button: #06b6d4;
+  --button-hover: #22d3ee;
+  --border: #d8b4fe;
+  --border-light: #ede9fe;
+  --text: #1e1b4b;
+  --error: #ff6b35;
 }
 
 .login-container {
   max-width: 350px;
   margin: 20px auto;
   padding: 20px 26px;
-  background: white;
+  background: linear-gradient(135deg, #faf5ff 0%, #f3e8ff 100%);
   border: 1px solid var(--border-light);
   border-radius: 4px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.15);
 }
 
 .login-logo {
@@ -62,8 +62,8 @@
 }
 
 .login-container input:focus {
-  border-color: #e77600;
-  box-shadow: 0 0 3px 2px rgba(228,121,17,.5);
+  border-color: #7c3aed;
+  box-shadow: 0 0 3px 2px rgba(124, 58, 237, 0.3);
 }
 
 .login-container button {
@@ -106,13 +106,13 @@
 
 .register-link {
   font-size: 13px;
-  color: #0066c0;
+  color: #7c3aed;
   text-decoration: none;
   cursor: pointer;
 }
 
 .register-link:hover {
-  color: #c45500;
+  color: #06b6d4;
   text-decoration: underline;
 }
 
